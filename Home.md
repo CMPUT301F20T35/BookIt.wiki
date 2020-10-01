@@ -1,4 +1,4 @@
-Welcome to the BookIt wiki!
+# Welcome to the BookIt wiki!
 
-TEAM MEMBERS:
+##  TEAM MEMBERS:
 Shiyu Xiu-xius666
