@@ -7,3 +7,5 @@ Zhengyao Zhang-zhengyao603<br />
 bi2-GevinUA
 ##  Part two deliverable:
 * [Story Backlog](https://github.com/CMPUT301F20T35/BookIt/wiki/Story-Backlog)
+* [User Interface Mockup](https://github.com/CMPUT301F20T35/BookIt/wiki/User-Interface-Mockup)
+* [Project Timeline](https://github.com/CMPUT301F20T35/BookIt/wiki/Project-Timeline)
