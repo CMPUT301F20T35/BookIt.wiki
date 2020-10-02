@@ -4,8 +4,9 @@
 
 [US 01.01.01](#us010101)  
 [US 01.02.01](#us010201)  
- 
+[US 01.03.01](#us010301) 
 
+[User Profiles](#userprofiles):
 ## Books
 ###### US01.01.01 
 | ID            | Description   |risk level|
@@ -17,10 +18,10 @@
 | :------------- | :------------- |:------------|
 | `US 01.02.01`  | As an owner, I want the book description by scanning it off the book (at least the ISBN).|2|
 
-
+###### US01.03.01
 | ID  | Description |risk level|
 | :------------- | :------------- |:------------|
-| Content Cell  | Content Cell  |Content Cell|
+| `US 01.03.01` | As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed.|2|
 
 | ID  | Description |risk level|
 | :------------- | :------------- |:------------|
