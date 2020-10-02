@@ -10,4 +10,4 @@ bi2-GevinUA
 * [User Interface Mockup](https://github.com/CMPUT301F20T35/BookIt/wiki/User-Interface-Mockup)
 * [Project Timeline](https://github.com/CMPUT301F20T35/BookIt/wiki/Project-Timeline)
 * [Object Oriented Analysis](https://github.com/CMPUT301F20T35/BookIt/wiki/Object-Oriented-Analysis)
-* [Work distribution](https://github.com/CMPUT301F20T35/BookIt/wiki/Work-Distribution)
+* [Work Distribution](https://github.com/CMPUT301F20T35/BookIt/wiki/Work-Distribution)
