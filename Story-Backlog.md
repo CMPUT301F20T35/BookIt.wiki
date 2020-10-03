@@ -27,15 +27,11 @@
 [Borrowing](#borrowing):
 
 [US 06.01.01](#us060101)
-
 [US 06.02.01](#us060201)
-
 [US 06.03.01](#us060301)
 
 [Returning](#returning):
-
 [US 07.01.01](#us070101)
-
 [US 07.02.01](#us070201)
 
 ## Books
