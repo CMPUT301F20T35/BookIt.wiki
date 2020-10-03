@@ -39,6 +39,17 @@
 * [US 07.01.01](#us070101)
 * [US 07.02.01](#us070201)
 
+[Photographs](#Photographs):
+
+* [US 08.01.01](#us080101)
+* [US 08.02.01](#us080201)
+* [US 08.03.01](#us080301)
+
+[Location](#Location):
+
+*[US 09.01.01](#us090101)
+*[US 09.02.01](#us090201)
+
 ## Books
 
 ###### US01.01.01
@@ -179,3 +190,38 @@
 | ID            | Description                                                                                                   | risk level | story points |
 | :------------ | :------------------------------------------------------------------------------------------------------------ | :--------- | :----------- |
 | `US 07.02.01` | As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available. | medium     | 3            |
+
+## Photographs
+
+###### US08.01.01
+
+| ID            | Description                                                                                               | risk level | story points |
+| :------------ | :-------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
+| `US 08.01.01` | As an owner, I want to optionally attach a photograph to a book of mine. | 1     | 1            |
+
+###### US08.02.01
+
+| ID            | Description                                                                                               | risk level | story points |
+| :------------ | :-------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
+| `US 08.02.01` | As an owner, I want to delete any attached photograph for a book of mine. | 1     | 1            |
+
+###### US08.03.01
+
+| ID            | Description                                                                                               | risk level | story points |
+| :------------ | :-------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
+| `US 08.03.01` | As an owner or borrower, I want to view any attached photograph for a book. | 3     | 2            |
+
+##Location
+
+###### US09.01.01
+
+| ID            | Description                                                                                               | risk level | story points |
+| :------------ | :-------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
+| `US 09.01.01` | As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book. | 2     | 3            |
+
+###### US09.02.01
+
+| ID            | Description                                                                                               | risk level | story points |
+| :------------ | :-------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
+| `US 09.02.01` | As a borrower, I want to view the geo location of where to receive a book I will be borrowing. | 1     | 2            |
+
