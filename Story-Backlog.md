@@ -56,42 +56,42 @@
 
 | ID            | Description                                                                                                                        | risk level | story points |
 | :------------ | :--------------------------------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 01.01.01` | As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN). | 3          | 3            |
+| `US 01.01.01` | As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN). | high          | 3            |
 
 ###### US01.02.01
 
 | ID            | Description                                                                               | risk level | story points |
 | :------------ | :---------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 01.02.01` | As an owner, I want the book description by scanning it off the book (at least the ISBN). | 2          | 3            |
+| `US 01.02.01` | As an owner, I want the book description by scanning it off the book (at least the ISBN). | medium          | 3            |
 
 ###### US01.03.01
 
 | ID            | Description                                                                                                        | risk level | story points |
 | :------------ | :----------------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 01.03.01` | As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed. | 2          | 1            |
+| `US 01.03.01` | As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed. | medium          | 1            |
 
 ###### US01.04.01
 
 | ID           | Description  | risk level   | story points |
 | :----------- | :-----------------------------------------------------------------------------------------------------------------| :----------- | :----------- |
-|`US 01.04.01`| As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.| 3       |       2      |
+|`US 01.04.01`| As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.| high       |       2      |
 
 ###### US01.05.01
 
 | ID           | Description  | risk level   | story points |
 | :----------- | :----------------------------------------------------------------------------------------------------------------- | :----------- | :----------- |
-| `US 01.05.01` | As an owner, I want to view a list of all my books, filtered by status| 2 |2           
+| `US 01.05.01` | As an owner, I want to view a list of all my books, filtered by status| medium |2           
 
 ###### US01.06.01
 
 | ID           | Description  | risk level   | story points |
 | :----------- |:----------------------------------------------------------------------------------------------------------------- | :----------- | :----------- |
-| `US 01.06.01` | As an owner, I want to view and edit a book description in my books. | 1 |1
+| `US 01.06.01` | As an owner, I want to view and edit a book description in my books. | low |1
 
 ###### US01.07.01
 | ID           | Description  | risk level   | story points |
 | :----------- |:----------------------------------------------------------------------------------------------------------------- | :----------- | :----------- |
-| `US 01.07.01` | As an owner, I want to delete a book in my books. | 3 |        1      |
+| `US 01.07.01` | As an owner, I want to delete a book in my books. | high |        1      |
 
 ## UserProfiles
 
@@ -197,19 +197,19 @@
 
 | ID            | Description                                                                                               | risk level | story points |
 | :------------ | :-------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 08.01.01` | As an owner, I want to optionally attach a photograph to a book of mine. | 1     | 1            |
+| `US 08.01.01` | As an owner, I want to optionally attach a photograph to a book of mine. | low     | 1            |
 
 ###### US08.02.01
 
 | ID            | Description                                                                                               | risk level | story points |
 | :------------ | :-------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 08.02.01` | As an owner, I want to delete any attached photograph for a book of mine. | 1     | 1            |
+| `US 08.02.01` | As an owner, I want to delete any attached photograph for a book of mine. | low     | 1            |
 
 ###### US08.03.01
 
 | ID            | Description                                                                                               | risk level | story points |
 | :------------ | :-------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 08.03.01` | As an owner or borrower, I want to view any attached photograph for a book. | 3     | 2            |
+| `US 08.03.01` | As an owner or borrower, I want to view any attached photograph for a book. | high     | 2            |
 
 ## Location
 
@@ -217,11 +217,11 @@
 
 | ID            | Description                                                                                               | risk level | story points |
 | :------------ | :-------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 09.01.01` | As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book. | 2     | 3            |
+| `US 09.01.01` | As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book. | medium     | 3            |
 
 ###### US09.02.01
 
 | ID            | Description                                                                                               | risk level | story points |
 | :------------ | :-------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 09.02.01` | As a borrower, I want to view the geo location of where to receive a book I will be borrowing. | 1     | 2            |
+| `US 09.02.01` | As a borrower, I want to view the geo location of where to receive a book I will be borrowing. | low     | 2            |
 
