@@ -6,7 +6,7 @@
 [US 01.02.01](#us010201)  
 [US 01.03.01](#us010301) 
 
-[User Profiles](#userprofiles):
+[User Profiles](#userprofiles):  
 [US 02.01.01](#us020101)  
 [US 02.02.01](#us020201)  
 [US 02.03.01](#us020301) 
