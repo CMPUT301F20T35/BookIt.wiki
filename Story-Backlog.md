@@ -2,38 +2,42 @@
 
 [Books](#books):
 
-[US 01.01.01](#us010101)  
-[US 01.02.01](#us010201)  
-[US 01.03.01](#us010301)
+* [US 01.01.01](#us010101)  
+* [US 01.02.01](#us010201)  
+* [US 01.03.01](#us010301)
+* [US 01.04.01](#us010401)
+* [US 01.05.01](#us010501)
+* [US 01.06.01](#us010601)
+* [US 01.07.01](#us010701)
 
 [User Profiles](#userprofiles):
 
-[US 02.01.01](#us020101)  
-[US 02.02.01](#us020201)  
-[US 02.03.01](#us020301)
+* [US 02.01.01](#us020101)  
+* [US 02.02.01](#us020201)  
+* [US 02.03.01](#us020301)
 
 [Searching](#searching):
 
-[US 03.01.01](#us030101)  
-[US 03.02.01](#us030201)
+* [US 03.01.01](#us030101)  
+* [US 03.02.01](#us030201)
 
 [Accepting](#accepting):
 
-[US 05.01.01](#us050101)  
-[US 05.02.01](#us050201)  
-[US 05.03.01](#us050301)  
-[US 05.04.01](#us050401)
+* [US 05.01.01](#us050101)  
+* [US 05.02.01](#us050201)  
+* [US 05.03.01](#us050301)  
+* [US 05.04.01](#us050401)
 
 [Borrowing](#borrowing):
 
-[US 06.01.01](#us060101)  
-[US 06.02.01](#us060201)  
-[US 06.03.01](#us060301)
+* [US 06.01.01](#us060101)
+* [US 06.02.01](#us060201)
+* [US 06.03.01](#us060301)
 
 [Returning](#returning):
 
-[US 07.01.01](#us070101)  
-[US 07.02.01](#us070201)  
+* [US 07.01.01](#us070101)
+* [US 07.02.01](#us070201)
 
 ## Books
 
@@ -55,21 +59,28 @@
 | :------------ | :----------------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
 | `US 01.03.01` | As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed. | 2          | 1            |
 
-| ID           | Description  | risk level   | story points |
-| :----------- | :----------- | :----------- | :----------- |
-| Content Cell | Content Cell | Content Cell |              |
+###### US01.04.01
 
 | ID           | Description  | risk level   | story points |
-| :----------- | :----------- | :----------- | :----------- |
-| Content Cell | Content Cell | Content Cell |              |
+| :----------- | :-----------------------------------------------------------------------------------------------------------------| :----------- | :----------- |
+|`US 01.04.01`| As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.| 3       |       2      |
+
+###### US01.05.01
 
 | ID           | Description  | risk level   | story points |
-| :----------- | :----------- | :----------- | :----------- |
-| Content Cell | Content Cell | Content Cell |              |
+| :----------- | :----------------------------------------------------------------------------------------------------------------- | :----------- | :----------- |
+| `US 01.05.01` | As an owner, I want to view a list of all my books, filtered by status| 2 |2           
+
+###### US01.06.01
 
 | ID           | Description  | risk level   | story points |
-| :----------- | :----------- | :----------- | :----------- |
-| Content Cell | Content Cell | Content Cell |              |
+| :----------- |:----------------------------------------------------------------------------------------------------------------- | :----------- | :----------- |
+| `US 01.06.01` | As an owner, I want to view and edit a book description in my books. | 1 |1
+
+###### US01.07.01
+| ID           | Description  | risk level   | story points |
+| :----------- |:----------------------------------------------------------------------------------------------------------------- | :----------- | :----------- |
+| `US 01.07.01` | As an owner, I want to delete a book in my books. | 3 |        1      |
 
 ## UserProfiles
 
