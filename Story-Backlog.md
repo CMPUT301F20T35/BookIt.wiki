@@ -95,12 +95,12 @@
 ###### US05.02.01
 | ID  | Description |risk level|story points
 | :------------- | :------------- |:------------|:----------|
-| `US 05.02.01`  | As an owner, I want to decline a request on one of my books, so that I may have agency in deciding who I am lending my books to. |medium|3|
+| `US 05.02.01`  | As an owner, I want to decline a request on one of my books, so that I may have agency in deciding who I am lending my books to. |medium|2|
 
 ###### US05.03.01
 | ID  | Description |risk level|story points
 | :------------- | :------------- |:------------|:----------|
-| `US 05.03.01`  | As a borrower, I want to be notified of an accepted request, so that I may begin planning to meet the owner to borrow the book.  |medium|3|
+| `US 05.03.01`  | As a borrower, I want to be notified of an accepted request, so that I may begin planning to meet the owner to borrow the book.  |low|2|
 
 ###### US05.04.01
 | ID  | Description |risk level|story points
