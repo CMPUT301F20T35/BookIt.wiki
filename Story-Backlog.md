@@ -17,6 +17,13 @@
 [US 03.01.01](#us030101)  
 [US 03.02.01](#us030201) 
 
+[Accepting](#accepting):  
+
+[US 05.01.01](#us050101)
+[US 05.02.01](#us050201)
+[US 05.03.01](#us050301)
+[US 05.04.01](#us050401)
+
 
 ## Books
 ###### US01.01.01 
@@ -78,3 +85,24 @@
 | ID  | Description |risk level|story points
 | :------------- | :------------- |:------------|:----------|
 | `US 03.02.01`  | As a borrower, I want search results to show each book with its description, owner username, and status.  |medium|3|
+
+## Accepting
+###### US05.01.01
+| ID  | Description |risk level|story points
+| :------------- | :------------- |:------------|:----------|
+| `US 05.01.01`  | As an owner, I want to accept a request on one of my books (Any other requests are declined), so that I may lend out my book and notify borrowers that the book is no longer available. |medium|3|
+
+###### US05.02.01
+| ID  | Description |risk level|story points
+| :------------- | :------------- |:------------|:----------|
+| `US 05.02.01`  | As an owner, I want to decline a request on one of my books, so that I may have agency in deciding who I am lending my books to. |medium|3|
+
+###### US05.03.01
+| ID  | Description |risk level|story points
+| :------------- | :------------- |:------------|:----------|
+| `US 05.03.01`  | As a borrower, I want to be notified of an accepted request, so that I may begin planning to meet the owner to borrow the book.  |medium|3|
+
+###### US05.04.01
+| ID  | Description |risk level|story points
+| :------------- | :------------- |:------------|:----------|
+| `US 05.04.01`  | As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so that I may begin planning to meet the owners and borrow the books and keep track of my requests. |medium|3|
