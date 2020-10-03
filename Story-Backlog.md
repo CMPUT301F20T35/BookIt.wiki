@@ -55,26 +55,26 @@
 ###### US02.01.01 
 | ID  | Description |risk level|story points
 | :------------- | :------------- |:------------|:----------|
-| `US 02.01.01`  | Content Cell  |Content Cell||
+| `US 02.01.01`  | As an owner or borrower, I want a profile with a unique username and my contact information.  |Content Cell||
 
 ###### US02.02.01
 | ID  | Description |risk level|story points
 | :------------- | :------------- |:------------|:----------|
-| `US 02.02.01`  | Content Cell  |Content Cell||
+| `US 02.02.01`  | As an owner or borrower, I want to edit the contact information in my profile.  |Content Cell||
 
 ###### US02.03.01
 | ID  | Description |risk level|story points
 | :------------- | :------------- |:------------|:----------|
-| `US 02.03.01`  | Content Cell  |Content Cell||
+| `US 02.03.01`  | As an owner or borrower, I want to retrieve and show the profile of a presented username.  |Content Cell||
 
 
 ## Searching
 ###### US03.01.01
 | ID  | Description |risk level|story points
 | :------------- | :------------- |:------------|:----------|
-| `US 03.01.01`  | Content Cell  |Content Cell||
+| `US 03.01.01`  | As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.  |Content Cell||
 
 ###### US03.02.01
 | ID  | Description |risk level|story points
 | :------------- | :------------- |:------------|:----------|
-| `US 03.02.01`  | Content Cell  |Content Cell||
+| `US 03.02.01`  | As a borrower, I want search results to show each book with its description, owner username, and status.  |Content Cell||
