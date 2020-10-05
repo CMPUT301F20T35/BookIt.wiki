@@ -74,24 +74,24 @@
 
 | ID           | Description  | risk level   | story points |
 | :----------- | :-----------------------------------------------------------------------------------------------------------------| :----------- | :----------- |
-|`US 01.04.01`| As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.| high       |       2      |
+|`US 01.04.01`| As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers，so that owner can have a look at the info of their books| high       |       2      |
 
 ###### US01.05.01
 
 | ID           | Description  | risk level   | story points |
 | :----------- | :----------------------------------------------------------------------------------------------------------------- | :----------- | :----------- |
-| `US 01.05.01` | As an owner, I want to view a list of all my books, filtered by status| medium |2           
+| `US 01.05.01` | As an owner, I want to view a list of all my books, filtered by status, so that the owner can quickly get the current status of their books | medium |2           
 
 ###### US01.06.01
 
 | ID           | Description  | risk level   | story points |
 | :----------- |:----------------------------------------------------------------------------------------------------------------- | :----------- | :----------- |
-| `US 01.06.01` | As an owner, I want to view and edit a book description in my books. | low |1
+| `US 01.06.01` | As an owner, I want to view and edit a book description in my books, so that the owner is able to change the book info anytime | low |1
 
 ###### US01.07.01
 | ID           | Description  | risk level   | story points |
 | :----------- |:----------------------------------------------------------------------------------------------------------------- | :----------- | :----------- |
-| `US 01.07.01` | As an owner, I want to delete a book in my books. | high |        1      |
+| `US 01.07.01` | As an owner, I want to delete a book in my books, so that the owner can change the books that he wants to rent out. | high |        1      |
 
 ## UserProfiles
 
