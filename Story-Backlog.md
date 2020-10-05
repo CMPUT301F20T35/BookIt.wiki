@@ -62,7 +62,7 @@
 
 | ID            | Description                                                                               | risk level | story points |
 | :------------ | :---------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 01.02.01` | As an owner, I want the book description by scanning it off the book (at least the ISBN). | medium          | 3            |
+| `US 01.02.01` | As an owner, I want the book description by scanning it off the book (at least the ISBN), so that owner can quickly get the info of the books in hand| medium          | 3            |
 
 ###### US01.03.01
 
