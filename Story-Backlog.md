@@ -56,7 +56,7 @@
 
 | ID            | Description                                                                                                                        | risk level | story points |
 | :------------ | :--------------------------------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 01.01.01` | As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN). | high          | 3            |
+| `US 01.01.01` | As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN)，so that owner can keep track of their books  | high          | 3            |
 
 ###### US01.02.01
 
@@ -68,7 +68,7 @@
 
 | ID            | Description                                                                                                        | risk level | story points |
 | :------------ | :----------------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 01.03.01` | As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed. | medium          | 1            |
+| `US 01.03.01` | As an owner or borrower, I want a book to have a status to be one of available, requested, accepted, or borrowed, so that borrower can know the whether the book is able to borrow or the owner can know the status of their book | medium          | 1            |
 
 ###### US01.04.01
 
