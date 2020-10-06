@@ -99,19 +99,19 @@
 
 | ID            | Description                                                                                  | risk level | story points |
 | :------------ | :------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 02.01.01` | As an owner or borrower, I want a profile with a unique username and my contact information. | low        | 1            |
+| `US 02.01.01` | As an owner or borrower, I want a profile with a unique username and my contact information, so that I can communicate with a specific user. | low        | 1            |
 
 ###### US02.02.01
 
 | ID            | Description                                                                    | risk level | story points |
 | :------------ | :----------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 02.02.01` | As an owner or borrower, I want to edit the contact information in my profile. | low        | 1            |
+| `US 02.02.01` | As an owner or borrower, I want to edit the contact information in my profile, so that I can update my profile information. | low        | 1            |
 
 ###### US02.03.01
 
 | ID            | Description                                                                               | risk level | story points |
 | :------------ | :---------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 02.03.01` | As an owner or borrower, I want to retrieve and show the profile of a presented username. | medium     | 2            |
+| `US 02.03.01` | As an owner or borrower, I want to retrieve and show the profile of a presented username, so that I can check the basic information before I decide whether to borrow a book from him/her. | medium     | 2            |
 
 ## Searching
 
@@ -119,7 +119,7 @@
 
 | ID            | Description                                                                                                                                              | risk level | story points |
 | :------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 03.01.01` | As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword. | medium     | 3            |
+| `US 03.01.01` | As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword, so that I can find the book I am interested and is currently available.  | medium     | 3            |
 
 ###### US03.02.01
 
