@@ -194,19 +194,19 @@
 
 | ID            | Description                                                                                               | risk level | story points |
 | :------------ | :-------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 08.01.01` | As an owner, I want to optionally attach a photograph to a book of mine. | low     | 1            |
+| `US 08.01.01` | As an owner, I want to optionally attach a photograph to a book of mine so that i can use the photographs as my willings. | low     | 1            |
 
 ###### US08.02.01
 
 | ID            | Description                                                                                               | risk level | story points |
 | :------------ | :-------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 08.02.01` | As an owner, I want to delete any attached photograph for a book of mine. | low     | 1            |
+| `US 08.02.01` | As an owner, I want to delete any attached photograph for a book of mine so that i can delete any photographs which i think not suitable of my book. | low     | 1            |
 
 ###### US08.03.01
 
 | ID            | Description                                                                                               | risk level | story points |
 | :------------ | :-------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 08.03.01` | As an owner or borrower, I want to view any attached photograph for a book. | high     | 2            |
+| `US 08.03.01` | As an owner or borrower, I want to view any attached photograph for a book so that i can check out if it is good or not for each book. | high     | 2            |
 
 ## Location
 
@@ -214,11 +214,11 @@
 
 | ID            | Description                                                                                               | risk level | story points |
 | :------------ | :-------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 09.01.01` | As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book. | medium     | 3            |
+| `US 09.01.01` | As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book so that i can search the book location on very easy way. | medium     | 3            |
 
 ###### US09.02.01
 
 | ID            | Description                                                                                               | risk level | story points |
 | :------------ | :-------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 09.02.01` | As a borrower, I want to view the geo location of where to receive a book I will be borrowing. | low     | 2            |
+| `US 09.02.01` | As a borrower, I want to view the geo location of where to receive a book I will be borrowing so that i can borrow a book very easily. | low     | 2            |
 
