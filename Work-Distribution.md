@@ -1,3 +1,4 @@
 ## Part2:
 * xius666: finished the book part storylog
 * zhengyao603: working on story backlog of user profile and searching
+* yuzhen3:finished Photographs and location part on backlog
