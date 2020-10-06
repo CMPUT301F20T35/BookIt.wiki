@@ -1,1 +1,0 @@
-yuzhen3:finished Photographs and location part on backlog
