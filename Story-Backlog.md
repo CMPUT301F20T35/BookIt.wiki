@@ -160,19 +160,19 @@
 
 | ID            | Description                                                                                               | risk level | story points |
 | :------------ | :-------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 06.01.01` | As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed. | medium     | 3            |
+| `US 06.01.01` | As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed, so that I can confirm that I have handed over the book. | medium     | 3            |
 
 ###### US06.02.01
 
 | ID            | Description                                                                                                     | risk level | story points |
 | :------------ | :-------------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 06.02.01` | As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it. | medium     | 3            |
+| `US 06.02.01` | As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it so that I can confirm I have received the book. | medium     | 3            |
 
 ###### US06.03.01
 
 | ID            | Description                                                                                                     | risk level | story points |
 | :------------ | :-------------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 06.03.01` | As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it. | medium     | 2            |
+| `US 06.03.01` | As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so that I can get the detail of these books including their owners. | medium     | 2            |
 
 ## Returning
 
@@ -180,13 +180,13 @@
 
 | ID            | Description                                                                                                          | risk level | story points |
 | :------------ | :------------------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 07.01.01` | As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available. | medium     | 3            |
+| `US 07.01.01` | As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available so that I can confirm that I have handed over the book I want to return. | medium     | 3            |
 
 ###### US07.02.01
 
 | ID            | Description                                                                                                   | risk level | story points |
 | :------------ | :------------------------------------------------------------------------------------------------------------ | :--------- | :----------- |
-| `US 07.02.01` | As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available. | medium     | 3            |
+| `US 07.02.01` | As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available so that I can confirm that I have received the returned book. | medium     | 3            |
 
 ## Photographs
 
