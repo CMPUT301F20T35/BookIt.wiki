@@ -125,11 +125,8 @@
 
 | ID            | Description                                                                                              | risk level | story points |
 | :------------ | :------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 03.02.01` | As a borrower, I want search results to show each book with its description, owner username, and status. | medium     | 3            |
+| `US 03.02.01` | As a borrower, I want search results to show each book with its description, owner username, and status, so that I can have the detailed information of each desired book. | medium     | 3            |
 
-| ID            | Description                                                                                              | risk level | story points |
-| :------------ | :------------------------------------------------------------------------------------------------------- | :--------- | :----------- |
-| `US 03.02.01` | As a borrower, I want search results to show each book with its description, owner username, and status. | medium     | 3            |
 
 ## Accepting
 
