@@ -1,1 +1,1 @@
-todo
+![user story](file:///Users/shiyuxiu/Desktop/cmput301/project/Home%20screen.png)
