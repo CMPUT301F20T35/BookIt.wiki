@@ -140,26 +140,26 @@
 
 |ID             | Description                                                                                       |risk level    | story point  |
 | :-----------  | :-------------------------------------------------------------------------------------------------| :----------- | :----------- |
-| `US 04.01.01` | As a borrower, I want to request a book that is not currently accepted or borrowed. so that I can know which book cannot be borrow in this time | low          |1             |
+| `US 04.01.01` | As a borrower, I want to request a book that is not currently accepted or borrowed. so that borrower can know which book cannot be borrow in this time. | low          |1             |
 
 ###### US04.02.01
 
 |ID             | Description                                                                                       |risk level    | story point  |
 | :-----------  | :-------------------------------------------------------------------------------------------------| :----------- | :----------- |
-| `US 04.02.01` | As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status. | medium |3             |
+| `US 04.02.01` | As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status. so that borrower can check request information.  | medium |3             |
 
 ###### US04.03.01
 
 |ID             | Description                                                                                       |risk level    | story point  |
 | :-----------  | :-------------------------------------------------------------------------------------------------| :----------- | :----------- |
-| `US 04.03.01` | As an owner, I want to be notified of a request.                                                 | medium       |2             |
+| `US 04.03.01` | As an owner, I want to be notified of a request. so that owner can receive notice about status of his book.                                    | medium       |2             |
 
 
 ###### US04.04.01
 
 |ID             | Description                                                                                      |risk level    | story point  |
 | :-----------  | :------------------------------------------------------------------------------------------------| :----------- | :----------- |
-| `US 04.04.01` | As an owner, I want to view all the requests on one of my books.                                | medium       |2             |
+| `US 04.04.01` | As an owner, I want to view all the requests on one of my books.so that owner can be check who borrow his book.   | medium       |2             |
 
 
 
