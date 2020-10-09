@@ -140,7 +140,7 @@
 
 |ID             | Description                                                                                       |risk level    | story point  |
 | :-----------  | :-------------------------------------------------------------------------------------------------| :----------- | :----------- |
-| `US 04.01.01` | As a borrower, I want to request a book that is not currently accepted or borrowed. | low          |1             |
+| `US 04.01.01` | As a borrower, I want to request a book that is not currently accepted or borrowed. so that I can know which book cannot be borrow in this time | low          |1             |
 
 ###### US04.02.01
 
