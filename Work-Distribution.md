@@ -10,3 +10,4 @@
 
 ### October8 - October15
 * xiu：work on the login,signup and home and profile page in the Mockup.
+* shawnxu: working on the search book, book description and edit book information screen in the Mockup
