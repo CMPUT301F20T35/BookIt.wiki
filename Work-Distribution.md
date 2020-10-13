@@ -13,3 +13,4 @@
 * xiu：work on the login, signup and home and profile page in the Mockup 
 * shawnxu: working on the search book, book description and edit book information screen in the Mockup
 * zhengyao603: working on map location, scanning code and adding new book screen in the Mockup.
+* xichen1: working on owner and borrower book list screen in the Mockup
