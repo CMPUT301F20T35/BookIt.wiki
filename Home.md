@@ -11,5 +11,5 @@ Nianxiang Xu-shawnxu<br />
 * [Story Backlog](https://github.com/CMPUT301F20T35/BookIt/wiki/Story-Backlog)
 * [User Interface Mockup](https://github.com/CMPUT301F20T35/BookIt/wiki/User-Interface-Mockup)
 * [Project Timeline](https://github.com/CMPUT301F20T35/BookIt/wiki/Project-Timeline)
-* [Object Oriented Analysis](https://github.com/CMPUT301F20T35/BookIt/wiki/UML)
+* [Object Oriented Analysis](https://github.com/CMPUT301F20T35/BookIt/wiki/Object-Oriented-Analysis)
 * [Work Distribution](https://github.com/CMPUT301F20T35/BookIt/wiki/Work-Distribution)
