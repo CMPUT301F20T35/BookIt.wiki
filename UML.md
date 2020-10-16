@@ -1,1 +1,0 @@
-![BookIt UML.png](https://i.loli.net/2020/10/15/KR2dshyeXnxLDGk.png)
