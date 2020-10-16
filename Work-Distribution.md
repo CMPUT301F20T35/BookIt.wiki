@@ -6,14 +6,14 @@
 * yuzhen3:finished Photographs and location part on backlog
 * GevinUA: working on story backlog of Accepting.
 * shawnxu: working on the story backlog of Requesting
-* xichen1: working on story backlog of Borrowing and Receiving
+* xichen3: working on story backlog of Borrowing and Receiving
 ----
 
 ### October8 - October15
 * xiu：work on the login, signup and home and profile page in the Mockup 
 * shawnxu: working on the search book, book description and edit book information screen in the Mockup
 * Zhengyao: working on map location, scanning code and adding new book screen in the Mockup.
-* Xichen Pan: working on owner and borrower book list screen in the Mockup
+* xichen3: working on owner and borrower book list screen in the Mockup
 * yuzhen3：work on the book details pages for borrower , renter, with map and with datil of people who are able to give books on mock up
 * GevinUA: working on UML function design and mockup interface checking.
 > Note1: we as a group connect all the pages together
