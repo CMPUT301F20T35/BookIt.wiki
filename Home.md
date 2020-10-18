@@ -13,3 +13,8 @@ Nianxiang Xu-shawnxu<br />
 * [Project Timeline](https://github.com/CMPUT301F20T35/BookIt/wiki/Project-Timeline)
 * [Object Oriented Analysis](https://github.com/CMPUT301F20T35/BookIt/wiki/Object-Oriented-Analysis)
 * [Work Distribution](https://github.com/CMPUT301F20T35/BookIt/wiki/Work-Distribution)
+
+###  Some resources:
+* [UI library](https://github.com/wasabeef/awesome-android-ui)
+* [Material design tutorial](https://material.io/develop/android)
+* [Material design icons](https://material.io/resources/icons/?style=baseline)
