@@ -19,3 +19,6 @@
 > Note1: we as a group connect all the pages together
 >
 > Note2: as a group, we draw the UML diagram together
+----
+
+### October15 - October22
