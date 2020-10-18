@@ -18,3 +18,4 @@ Nianxiang Xu-shawnxu<br />
 * [UI library](https://github.com/wasabeef/awesome-android-ui)
 * [Material design tutorial](https://material.io/develop/android)
 * [Material design icons](https://material.io/resources/icons/?style=baseline)
+* [Material color palette](https://www.materialpalette.com/)
