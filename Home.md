@@ -13,6 +13,8 @@ Nianxiang Xu-shawnxu<br />
 * [Project Timeline](https://github.com/CMPUT301F20T35/BookIt/wiki/Project-Timeline)
 * [Object Oriented Analysis](https://github.com/CMPUT301F20T35/BookIt/wiki/Object-Oriented-Analysis)
 * [Work Distribution](https://github.com/CMPUT301F20T35/BookIt/wiki/Work-Distribution)
+##  Part 3 deliverable:
+* [Work Distribution](https://github.com/CMPUT301F20T35/BookIt/wiki/Work-Distribution)
 
 ###  Some resources:
 * [UI library](https://github.com/wasabeef/awesome-android-ui)
