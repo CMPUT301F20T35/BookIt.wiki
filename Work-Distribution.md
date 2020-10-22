@@ -22,3 +22,4 @@
 ----
 
 ### October15 - October22
+*xiu：work on Login functionality and firebase authentication, also the profile page without the connecting to the firestore,also the main four page with the navigation bar.
