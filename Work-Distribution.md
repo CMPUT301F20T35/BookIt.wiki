@@ -30,3 +30,4 @@
 
 ### October15 - October29
 * zhengyao: work on layout, navigation and fragments of four subpages and Borrow page
+* yuzhengao:work on update and fetch on the firestore class.
