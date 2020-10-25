@@ -25,8 +25,8 @@
 * xiu：work on Login functionality and firebase authentication, also the profile page without the connecting to the firestore,also the main four page with the navigation bar.
 * xichen3: work on Signup functionality and firebase user addition, and the profile page default user image test. Still working on the related tests and documentation.
 * GevinUA: work on owner adding and deleting functionality by implementing recycler view. Still working on image processing part.
-* zhengyao: work on navigation and fragments of four subpages and MyBook page
+* zhengyao: work on layout, navigation and fragments of four subpages and MyBook page
 ---
 
 ### October15 - October29
-* zhengyao: work on navigation and fragments of four subpages and Borrow page
+* zhengyao: work on layout, navigation and fragments of four subpages and Borrow page
