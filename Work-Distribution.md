@@ -32,3 +32,4 @@
 * zhengyao: work on layout, navigation and fragments of four subpages and Borrow page
 * yuzhengao:work on update and fetch on the firestore class.
 * shawnxu: work on book detail, owner detail and scan code page. update the navigation.  
+* xichen3: work on the user creation in the firestore, help @yuzhengao fix some profile bugs.
