@@ -9,7 +9,7 @@
 * xichen3: working on story backlog of Borrowing and Receiving
 ----
 
-### October8 - October15
+### October9 - October15
 * xiu：work on the login, signup and home and profile page in the Mockup 
 * shawnxu: working on the search book, book description and edit book information screen in the Mockup
 * Zhengyao: working on map location, scanning code and adding new book screen in the Mockup.
@@ -21,16 +21,19 @@
 > Note2: as a group, we draw the UML diagram together
 ----
 
-### October15 - October22
+### October16 - October22
 * xiu：work on Login functionality and firebase authentication, also the profile page without the connecting to the firestore,also the main four page with the navigation bar.
 * xichen3: work on Signup functionality and firebase user addition, and the profile page default user image test. Still working on the related tests and documentation.
 * GevinUA: work on owner adding and deleting functionality by implementing recycler view. Still working on image processing part.
 * zhengyao: work on layout, navigation and fragments of four subpages and MyBook page
 ---
 
-### October22 - October29
+### October23 - October29
 * zhengyao: work on layout, navigation and fragments of four subpages and Borrow page
 * yuzhengao:work on update and fetch on the firestore class.
 * shawnxu: work on book detail, owner detail and scan code page. update the navigation.  
 * xichen3: work on the user creation in the firestore, help @yuzhengao fix some profile bugs.
 * xiu:work on the map API and Add book to the firestore
+---
+
+### October30 - November5
