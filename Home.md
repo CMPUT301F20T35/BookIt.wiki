@@ -15,7 +15,7 @@ Nianxiang Xu-shawnxu<br />
 * [Project Timeline](https://github.com/CMPUT301F20T35/BookIt/wiki/Project-Timeline)
 
 ##  Part 3 deliverable:
-* [Code Base](https://github.com/CMPUT301F20T35/BookIt/tree/master/Code/app/src/main/java/com/example/bookit)
+* [Code Base](https://github.com/CMPUT301F20T35/BookIt/tree/master/Code)
 * [Story Backlog](https://github.com/CMPUT301F20T35/BookIt/wiki/Story-Backlog)
 * [User Interface Mockup](https://github.com/CMPUT301F20T35/BookIt/wiki/User-Interface-Mockup)
 * [Object Oriented Analysis](https://github.com/CMPUT301F20T35/BookIt/wiki/Object-Oriented-Analysis)
