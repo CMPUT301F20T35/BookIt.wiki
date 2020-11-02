@@ -37,4 +37,4 @@
 ---
 
 ### October30 - November5
-* zhengyao: work on basic navigation on borrower action and some tests for previous functionality
+* zhengyao: change UML and interface mockup based on TA feedback, and write some test cases.
