@@ -1,1 +1,1 @@
-![Booklt UML](https://lucid.app/publicSegments/view/5da8e63b-9534-4d53-9e03-c40215e9b72b/image.png)
+![Booklt UML](https://lucid.app/publicSegments/view/c5223204-3b53-441b-8817-670af54b1fa7/image.png)
