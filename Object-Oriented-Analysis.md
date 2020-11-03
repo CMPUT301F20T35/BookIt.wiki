@@ -1,1 +1,1 @@
-![BookIt UML.png](https://i.loli.net/2020/10/16/QHjKL4r6G3Ymf9R.png)
+![Booklt UML](https://lucid.app/publicSegments/view/5da8e63b-9534-4d53-9e03-c40215e9b72b/image.png)
