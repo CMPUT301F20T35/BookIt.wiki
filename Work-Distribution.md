@@ -38,3 +38,4 @@
 
 ### October30 - November5
 * zhengyao: change UML and interface mockup based on TA feedback, and write some test cases.
+* xichen3: work on adding new book UI, implement the function to scan the book, and the delete of book.
