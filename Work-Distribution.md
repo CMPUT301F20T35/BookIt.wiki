@@ -34,12 +34,14 @@
 * shawnxu: work on book detail, owner detail and scan code page. update the navigation.  
 * xichen3: work on the user creation in the firestore, help @yuzhengao fix some profile bugs.
 * xiu:work on the map API and Add book to the firestore
+* GevinUA:work on the borrow and owner recycler view with delete functionality
 ---
 
 ### October30 - November5
 * zhengyao: update UML and interface mockup based on TA feedback, write java docs, write unit tests and intent tests
 * xichen3: work on adding new book UI, implement the function to scan the book, and the delete of book.
 * xiu:finished view book detail and edit book detail including pictures and implement the view owner detail
+* GevinUA:work on the request fragment and connect it with database
 
 ### October6 - November13
 * xiu:finish pushing the borrower notification when owner accepted their request and also deleting the notification
