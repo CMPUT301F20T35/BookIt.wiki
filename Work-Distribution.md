@@ -40,3 +40,5 @@
 * zhengyao: update UML and interface mockup based on TA feedback, write java docs, write unit tests and intent tests
 * xichen3: work on adding new book UI, implement the function to scan the book, and the delete of book.
 * xiu:finished view book detail and edit book detail including pictures and implement the view owner detail
+### October6 - November13
+* xiu:finish pushing the borrower notification when owner accepted their request 
