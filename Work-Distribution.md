@@ -51,3 +51,4 @@
 * zhengyao: work on fetching info from firestore for borrower available page
 * GevinUA: work on requesting functionality for borrower 
 * xichen3: work on search feature in the borrower screen
+* yuzhen3 : work on getting notified of request for owner 
