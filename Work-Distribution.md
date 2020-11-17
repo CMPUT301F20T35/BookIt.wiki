@@ -50,3 +50,4 @@
 * xiu:finish pushing the borrower notification when owner accepted their request and also deleting the notification
 * zhengyao: work on fetching info from firestore for borrower available page
 * GevinUA: work on requesting functionality for borrower 
+* xichen3: work on search feature in the borrower screen
