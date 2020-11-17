@@ -44,6 +44,9 @@
 * xiu:finished view book detail and edit book detail including pictures and implement the view owner detail
 * GevinUA:work on the request fragment and connect it with database
 * yuzhen3：work on the fetch owner/borrower book with different types , and set a click button to switch book type
+---
 
 ### October6 - November13
 * xiu:finish pushing the borrower notification when owner accepted their request and also deleting the notification
+* zhengyao: work on fetching info from firestore for borrower available page
+* GevinUA: work on requesting functionality for borrower 
