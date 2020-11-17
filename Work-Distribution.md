@@ -26,11 +26,12 @@
 * xichen3: work on Signup functionality and firebase user addition, and the profile page default user image test. Still working on the related tests and documentation.
 * GevinUA: work on owner adding and deleting functionality by implementing recycler view. Still working on image processing part.
 * zhengyao: work on layout, navigation and fragments of four subpages and MyBook page
+* yuzhen3 : work on firebase store image , and fetch images to the personal info page
 ---
 
 ### October23 - October29
 * zhengyao: work on layout, navigation and fragments of four subpages and Borrow page
-* yuzhengao:work on update and fetch on the firestore class.
+* yuzhen3:work on update and fetch on the firestore class.
 * shawnxu: work on book detail, owner detail and scan code page. update the navigation.  
 * xichen3: work on the user creation in the firestore, help @yuzhengao fix some profile bugs.
 * xiu:work on the map API and Add book to the firestore
