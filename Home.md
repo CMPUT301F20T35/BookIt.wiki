@@ -1,7 +1,7 @@
 # Welcome to the BookIt wiki!
 
 ##  TEAM MEMBERS:
-Shiyu Xiu-xius666<br />
+Shiyu Xiu-xiu<br />
 Xichen Pan-xichen1<br />
 Zhengyao Zhang-zhengyao603<br />
 Yuzhen Gao-yuzhen3<br />
