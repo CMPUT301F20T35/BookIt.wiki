@@ -27,6 +27,7 @@
 * GevinUA: work on owner adding and deleting functionality by implementing recycler view. Still working on image processing part.
 * zhengyao: work on layout, navigation and fragments of four subpages and MyBook page
 * yuzhen3 : work on firebase store image , and fetch images to the personal info page
+* shawnxu : work on owner detail, book return and book request page 
 ---
 
 ### October23 - October29
