@@ -48,10 +48,19 @@
 * shawnxu：work on edit the UML and write the test work by story backlog.
 ---
 
-### October6 - November13
+### November13 - November19
 * xiu:finish pushing the borrower notification when owner accepted their request and also deleting the notification
 * zhengyao: work on fetching info from firestore for borrower available page
 * GevinUA: work on requesting functionality for borrower 
 * xichen3: work on search feature in the borrower screen
 * yuzhen3 : work on getting notified of request for owner
-* shawnxu: work on owner notification 
+* shawnxu: work on owner notification
+---
+
+### November20 - November26
+* xiu:
+* zhengyao:
+* GevinUA:
+* xichen3:
+* yuzhen3:
+* shawnxu: 
