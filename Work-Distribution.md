@@ -61,6 +61,6 @@
 * xiu:
 * zhengyao:
 * GevinUA:
-* xichen3:
+* xichen3: keyword searching feature, borrow/return ISBN scan
 * yuzhen3:
 * shawnxu: 
