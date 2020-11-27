@@ -63,4 +63,4 @@
 * GevinUA:
 * xichen3: keyword searching feature, borrow/return ISBN scan
 * yuzhen3:
-* shawnxu: 
+* shawnxu: rewrite Mockup and work on the test cases
