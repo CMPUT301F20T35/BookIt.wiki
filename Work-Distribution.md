@@ -60,7 +60,7 @@
 ### November20 - November26
 * xiu:fetch the current borrower in the return page and fix a crash bug
 * zhengyao: fix bugs, and work on test cases
-* GevinUA:
+* GevinUA: write the available book display and fixed this function bug.
 * xichen3: keyword searching feature, borrow/return ISBN scan
 * yuzhen3:
 * shawnxu: rewrite Mockup and work on the test cases
