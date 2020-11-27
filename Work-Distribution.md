@@ -58,7 +58,7 @@
 ---
 
 ### November20 - November26
-* xiu:
+* xiu:fetch the current borrower in the return page
 * zhengyao:
 * GevinUA:
 * xichen3: keyword searching feature, borrow/return ISBN scan
