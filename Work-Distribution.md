@@ -59,7 +59,7 @@
 
 ### November20 - November26
 * xiu:fetch the current borrower in the return page and fix a crash bug
-* zhengyao:
+* zhengyao: fix bugs, and work on test cases
 * GevinUA:
 * xichen3: keyword searching feature, borrow/return ISBN scan
 * yuzhen3:
