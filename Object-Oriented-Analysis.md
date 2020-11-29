@@ -1,1 +1,2 @@
+## If the png version is not clear enough, you can also check svg version here: [svg uml](https://github.com/CMPUT301F20T35/BookIt/blob/master/doc/uml.svg)
 ![uml.png](https://i.loli.net/2020/11/30/fd1oPTKBWnYlC7R.png)
