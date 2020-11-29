@@ -21,6 +21,13 @@ Nianxiang Xu-shawnxu<br />
 * [Object Oriented Analysis](https://github.com/CMPUT301F20T35/BookIt/wiki/Object-Oriented-Analysis)
 * [Work Distribution](https://github.com/CMPUT301F20T35/BookIt/wiki/Work-Distribution)
 
+## Part 4 deliverable:
+* [Code Base](https://github.com/CMPUT301F20T35/BookIt/tree/master/Code)
+* [Story Backlog](https://github.com/CMPUT301F20T35/BookIt/wiki/Story-Backlog)
+* [User Interface Mockup](https://github.com/CMPUT301F20T35/BookIt/wiki/User-Interface-Mockup)
+* [Object Oriented Analysis](https://github.com/CMPUT301F20T35/BookIt/wiki/Object-Oriented-Analysis)
+* [Work Distribution](https://github.com/CMPUT301F20T35/BookIt/wiki/Work-Distribution)
+
 ###  Some resources:
 * [UI library](https://github.com/wasabeef/awesome-android-ui)
 * [Material design tutorial](https://material.io/develop/android)
