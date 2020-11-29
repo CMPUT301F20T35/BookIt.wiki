@@ -1,5 +1,4 @@
 ![mockup](https://user-images.githubusercontent.com/72234348/100535476-3cc04b00-3211-11eb-8da2-88b1f7932bdc.png)
 
-![mockup_transition1](https://user-images.githubusercontent.com/71371297/98243420-28976f80-1f2b-11eb-9bad-b42f3ab5a577.png)<br />
-![mockup_transition2](https://user-images.githubusercontent.com/71371297/98243519-4e247900-1f2b-11eb-9b14-2f616fca66bb.png)
-<br />
+![exported-freehand png](https://user-images.githubusercontent.com/72234348/100535496-7002da00-3211-11eb-90a4-a89b7a345a62.png)
+![mockup (for transitio_n!)](https://user-images.githubusercontent.com/72234348/100535497-71cc9d80-3211-11eb-983a-2ba76ea86597.png)
