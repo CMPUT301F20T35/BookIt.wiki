@@ -62,5 +62,5 @@
 * zhengyao: fix bugs, and work on test cases
 * GevinUA: write the available book display and fixed this function bug.
 * xichen3: keyword searching feature, borrow/return ISBN scan
-* yuzhen3:
+* yuzhen3: fix some function to get the notification from owner request to borrower
 * shawnxu: rewrite Mockup and work on the test cases
