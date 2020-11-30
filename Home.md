@@ -27,6 +27,7 @@ Nianxiang Xu-shawnxu<br />
 * [User Interface Mockup](https://github.com/CMPUT301F20T35/BookIt/wiki/User-Interface-Mockup)
 * [Object Oriented Analysis](https://github.com/CMPUT301F20T35/BookIt/wiki/Object-Oriented-Analysis)
 * [Work Distribution](https://github.com/CMPUT301F20T35/BookIt/wiki/Work-Distribution)
+* [Demo Video](https://youtu.be/kiJFQdYvCO4)
 
 ###  Some resources:
 * [UI library](https://github.com/wasabeef/awesome-android-ui)
